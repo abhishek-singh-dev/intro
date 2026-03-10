@@ -66,7 +66,7 @@ Hosted at IBM Sydney by Macquarie University Big Data Society
 
 > ✦ See the full animated version of this profile ↓
 
-[![View Interactive Profile](https://img.shields.io/badge/View%20Interactive%20Portfolio%20%E2%86%92-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhishek-singh-dev.github.io/abhishek-singh-dev/)
+[![View Interactive Profile](https://img.shields.io/badge/View%20Interactive%20Portfolio%20%E2%86%92-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhishek-singh-dev.github.io/intro/)
 
 
 ---
